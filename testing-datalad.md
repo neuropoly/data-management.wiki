@@ -9,6 +9,9 @@ run commands remotely via VPN.
 
 # Permissions
 
+# Size limitations
+- The git repository will likely grow as we keep changing data. We need to understand how fast it grows: if files are moved? renamed? What is the best practice here?
+
 ## Testing
 - how does it work
 - who can connect to it

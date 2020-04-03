@@ -1,3 +1,3 @@
 Welcome to the datalad wiki!
 
-- [Testing datalad](#testing-datalad)
+- [Testing datalad](testing-datalad)

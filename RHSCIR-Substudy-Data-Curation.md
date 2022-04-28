@@ -12,4 +12,4 @@
 
 ## Uploading Data
 
-[ this will probably replicate much of the information from https://intranet.neuro.polymtl.ca/computing-resources/data/git-datasets.html ]
+[ this will probably replicate much of the information from https://intranet.neuro.polymtl.ca/computing-resources/data/git-datasets.html, but also modernize some of it ]

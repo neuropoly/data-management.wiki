@@ -1,0 +1,1 @@
+[ todo: document the knowledge needed by the various data curators across Canada participating in https://github.com/neuropoly/data-management/issues/77 ]

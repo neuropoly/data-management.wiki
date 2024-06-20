@@ -1,1 +1,1 @@
-blabla
+https://github.com/ivadomed/ivadomed/wiki/repositories#data

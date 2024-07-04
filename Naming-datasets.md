@@ -10,7 +10,7 @@ Fields:
 - anatomy = {brain, brainstem, cervical, lumbar, foot, ...}, default=None (if brain or brainstem or cervical, do not mention this)
 - study/site = {canproco, leipzig, ...}  Study associated with the dataset
 - field_strength = {3t, 7t, ...}, default=3t
-- contrast = {t1, t2, t2star, dwi, psir, stir, sem, tem, oi, ...}, default=None (if data is multiple contrasts, do not mention this; use it only for specific contrast, e.g., mp2rage)
+- contrast/modality = {t1, t2, t2star, dwi, psir, stir, sem, tem, oi, ...}, default=None (if data is multiple contrasts, do not mention this; use it only for specific contrast, e.g., mp2rage)
 
 Examples:
 - ms-basel-mp2rage
